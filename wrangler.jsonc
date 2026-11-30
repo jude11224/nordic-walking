@@ -11,7 +11,12 @@
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": [
+      "/api/*",
+      "/img/web/balance-pads.mp4",
+      "/img/web/nordic-walker-in-orange-vest-on-woodland-trail.mp4",
+      "/img/web/standing-wall-push-ups.mp4"
+    ]
   },
   // Storage. Cloudflare creates these namespaces automatically the first
   // time the site is deployed.

@@ -23,6 +23,6 @@ flowchart TD
 | Registration UI | `custom/js/register.js` |
 | Google integration | `google-apps-script/Code.gs` |
 
-`ASSETS` serves static files; `/api/*` runs the Worker first. The site loads Bootstrap 5.3.3 from jsDelivr and Nunito from Google Fonts.
+`ASSETS` serves static files. `/api/*` and the three video assets listed in `wrangler.jsonc` run the Worker first. The Worker serves byte ranges for those MP4 files so browsers can seek. The site loads Bootstrap 5.3.3 from jsDelivr and Nunito from Google Fonts.
 
 See [[Site Map]], [[Calendar Operations]], and [[Registration and Email]].

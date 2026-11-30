@@ -77,3 +77,4 @@ Prepared the vault and root agent instructions for main at the user’s request.
 - Added Crown Farm Preserve links, Knox and Avondale photo cards, and the new trail video to [[Wednesday Walks]]. Added wall push-ups and the existing balance-pad clip to **Fitness in motion** in [[Gallery]]. Private originals are outside the published assets.
 - Kept the 41-photo gallery and the exact Glacier Park sequence and caption. See [[December 2026 Approval]] for the approved media mapping.
 - A local browser check verified playback and seeking for all three placements on desktop and an emulated mobile viewport. All 41 gallery photos loaded with alt text, and both pages fit the viewport.
+- Cloudflare deployed the page updates from `eea9e1d`. The first live seeking check exposed Cloudflare's static asset range limitation. Added single-range handling for the three approved MP4 placements and checked range responses and the calendar route locally.

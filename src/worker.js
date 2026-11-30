@@ -28,8 +28,11 @@ const MAX_EVENTS = 1000;
 const enc = new TextEncoder();
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    if (request.method === 'GET' && /^\/img\/web\/[^/]+\.mp4$/.test(url.pathname) && request.headers.has('Range')) {
+      return serveVideoRange(request, env.ASSETS, ctx);
+    }
     if (!url.pathname.startsWith('/api/')) return env.ASSETS.fetch(request);
 
     try {
@@ -40,6 +43,72 @@ export default {
     }
   },
 };
+
+async function serveVideoRange(request, assets, ctx) {
+  const match = /^bytes=(\d*)-(\d*)$/i.exec(request.headers.get('Range'));
+  if (!match || !(match[1] || match[2])) return assets.fetch(request);
+
+  const fullRequest = new Request(request);
+  fullRequest.headers.delete('Range');
+  const full = await assets.fetch(fullRequest);
+  if (full.status !== 200 || !full.body || full.headers.has('Content-Encoding')) {
+    return full;
+  }
+
+  const ifRange = request.headers.get('If-Range');
+  if (ifRange && (ifRange.startsWith('W/') ||
+    (ifRange !== full.headers.get('ETag') && ifRange !== full.headers.get('Last-Modified')))) {
+    return full;
+  }
+
+  // The asset binding can omit Content-Length even when the public response has it.
+  // The three routed videos are bounded by Cloudflare's per-asset size limit.
+  const declaredSize = Number(full.headers.get('Content-Length'));
+  const bytes = Number.isSafeInteger(declaredSize) && declaredSize > 0 ? null : new Uint8Array(await full.arrayBuffer());
+  const size = bytes ? bytes.byteLength : declaredSize;
+  const start = match[1] ? Number(match[1]) : Math.max(0, size - Number(match[2]));
+  const end = match[1] && match[2] ? Math.min(Number(match[2]), size - 1) : size - 1;
+  if (start >= size || end < start) {
+    if (!bytes) await full.body.cancel();
+    return new Response(null, {
+      status: 416,
+      headers: { 'Accept-Ranges': 'bytes', 'Content-Range': `bytes */${size}` },
+    });
+  }
+
+  const headers = new Headers(full.headers);
+  headers.set('Accept-Ranges', 'bytes');
+  headers.set('Content-Range', `bytes ${start}-${end}/${size}`);
+  headers.set('Content-Length', String(end - start + 1));
+
+  if (bytes) return new Response(bytes.subarray(start, end + 1), { status: 206, headers });
+
+  const stream = new FixedLengthStream(end - start + 1);
+  ctx.waitUntil(writeVideoRange(full.body, stream.writable, start, end));
+  return new Response(stream.readable, { status: 206, headers });
+}
+
+async function writeVideoRange(body, writable, start, end) {
+  const reader = body.getReader();
+  const writer = writable.getWriter();
+  let offset = 0;
+  try {
+    while (offset <= end) {
+      const { value, done } = await reader.read();
+      if (done) throw new Error('Video ended before the requested byte range.');
+      const nextOffset = offset + value.byteLength;
+      if (nextOffset > start) {
+        await writer.write(value.subarray(Math.max(0, start - offset), end + 1 - offset));
+      }
+      offset = nextOffset;
+    }
+    await writer.close();
+  } catch (error) {
+    await writer.abort(error).catch(() => {});
+  } finally {
+    await reader.cancel().catch(() => {});
+  }
+}
 
 async function route(request, env, url) {
   const { pathname } = url;

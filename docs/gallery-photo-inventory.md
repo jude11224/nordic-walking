@@ -73,6 +73,7 @@ Canonical filenames in the table are relative to `img/web/`. For rows 1–35, th
 - `20261007_132646.jpg` (YMCA group) has no confirmed gallery placement and is not part of the approved 41.
 - Ambient music/nature sounds remain an optional question without a selected audio file.
 - The November 12 “Changes and pics” email has an 8,465,989-byte `20261111_113606.mp4` attachment and no placement instructions. The two `20261111_115305.mp4` links have different Drive file IDs. One is a 133,166,763-byte MP4 and the other returned 404 through the connected account, so their content could not be compared. Placement for the November clips and the match for the older `20241120_101802.mp4` remain open.
+- The November 29 resend of `20261111_115305.mp4` matches the accessible earlier copy byte for byte. It appears on Walk With Me Wednesdays as `nordic-walker-in-orange-vest-on-woodland-trail.mp4`. Fitness in motion uses `20260707_142038.mp4` as `standing-wall-push-ups.mp4` and `20260407_102717.mp4` as the existing `balance-pads.mp4`. The detailed mapping is in `vault/December 2026 Approval.md`.
 - Shared news article links are not explicit requests to publish articles.
 
 ## Validation

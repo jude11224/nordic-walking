@@ -65,3 +65,15 @@ Prepared the vault and root agent instructions for main at the user’s request.
 - Matched all 41 gallery images visually to their originals, including the two crops of one footbridge photo. Updated the path mapping and HTML references. Desktop and mobile checks loaded all 41 images with alt text on both local and live pages. All 317 local HTML references resolved.
 - Confirmed live that the 41-image gallery is already present with the JPEG pair. Verified the November 5 navigation, location, gallery and biography updates. Both live gallery videos decoded, and the Wednesday walking clip is separate from the group photo and has no audio stream.
 - Recorded both November video links and the email attachment in the inventory. One Drive link returned 404. The blue pinnie mockup is with the steering committee and website logo placement is open. The November 22 page changes are local.
+
+## 2026-11-29 — December calendar and media approval review
+
+- Confirmed zero December entries in the live event feed. Resolved Julie's two short links to Crown Farm Preserve resources and confirmed the official Knox and Avondale destinations.
+- Verified the ACTIVATOR panel and full-size link, the live Grills photos, the Glacier Park WebP location card, and the 41-entry gallery with the Glacier Park and water-strider sequence.
+- Compared three video originals with current clips, verified one earlier November Drive copy is byte-identical, and staged private review media. See [[December 2026 Approval]]. Site and calendar changes await approval.
+
+## 2026-11-30 — Approved walking-page and gallery updates
+
+- Added Crown Farm Preserve links, Knox and Avondale photo cards, and the new trail video to [[Wednesday Walks]]. Added wall push-ups and the existing balance-pad clip to **Fitness in motion** in [[Gallery]]. Private originals are outside the published assets.
+- Kept the 41-photo gallery and the exact Glacier Park sequence and caption. See [[December 2026 Approval]] for the approved media mapping.
+- A local browser check verified playback and seeking for all three placements on desktop and an emulated mobile viewport. All 41 gallery photos loaded with alt text, and both pages fit the viewport.

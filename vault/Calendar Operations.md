@@ -32,3 +32,7 @@ All four walks were added and verified on the public calendar on November 8. At 
 The November 19 live-site audit showed all four walks at **11:00 AM**, at the same dates and locations. This supersedes the older all-day display note; the audit did not edit calendar events or establish who updated the times.
 
 See [[Local Development]] and [[Deployment]].
+
+## December 2026 Wednesday walks
+
+The November 29 live event-feed check returned zero December events and zero recurring events. See [[December 2026 Approval]] for the four proposed entries and exact notes. January 2027 is pending.

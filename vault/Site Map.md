@@ -15,6 +15,8 @@
 
 Filename case matters: `Gallery.html` and `Information.html` begin with capitals.
 
-The live [[Gallery]] serves 41 unique image entries, including the adjacent Glacier Park and water-strider pair. The November 22 local update replaces those two JPEG references with WebP and adds the Glacier Park card to [[Wednesday Walks]]. The photo inventory is in `docs/gallery-photo-inventory.md`.
+The live [[Gallery]] serves 41 unique image entries, including the adjacent Glacier Park and water-strider pair. On November 29, the live gallery referenced the two WebP files, and the Glacier Park card was present on the live [[Wednesday Walks]] page. The photo inventory is in `docs/gallery-photo-inventory.md`.
+
+The November 30 changes add two videos to [[Gallery]] and three location entries and a second trail video to [[Wednesday Walks]].
 
 Related: [[Architecture]] · [[Content Maintenance]]

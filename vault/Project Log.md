@@ -78,3 +78,8 @@ Prepared the vault and root agent instructions for main at the user’s request.
 - Kept the 41-photo gallery and the exact Glacier Park sequence and caption. See [[December 2026 Approval]] for the approved media mapping.
 - A local browser check verified playback and seeking for all three placements on desktop and an emulated mobile viewport. All 41 gallery photos loaded with alt text, and both pages fit the viewport.
 - Cloudflare deployed the page updates from `eea9e1d`. The first live seeking check exposed Cloudflare's static asset range limitation. Added single-range handling for the three approved MP4 placements and checked range responses and the calendar route locally.
+- Cloudflare deployed `3c62db4`. The live site returned HTTP 206 for each clip, and all three played, sought, and resumed in desktop and emulated mobile browser checks. The live gallery loaded 41 distinct photos with alt text and kept the Glacier Park pair and caption. The production calendar and registration bindings were present. The calendar had no December events and required owner sign-in to add them.
+
+## 2026-11-30 — December walks published
+
+- Checked for duplicates and added four one-time walks on December 2, 9, 16, and 30. Verified each appears once in the public feed at 11:00 a.m., with a blank end time and notes that read “weather pending.” December 23 has no walk. January 2027 is pending.

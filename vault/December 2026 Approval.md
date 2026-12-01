@@ -1,10 +1,10 @@
 # December 2026 calendar and media approval
 
-Prepared November 29, 2026. Website publication approved November 30.
+Prepared November 29, 2026. Website publication and calendar entries were approved November 30.
 
 ## 1. Owner calendar
 
-The live public event feed returned zero December entries and zero recurring events on November 29. Recheck the feed before saving, then verify each approved entry appears once. [Live event feed](https://healthyfuturesnow.com/api/events) · [Julie's schedule](https://mail.google.com/mail/u/0/#all/1a2251dbea9126a1)
+The duplicate check returned zero December and recurring events. On November 30, the four entries were added and verified once each in the public feed. [Live event feed](https://healthyfuturesnow.com/api/events) · [Julie's schedule](https://mail.google.com/mail/u/0/#all/1a2251dbea9126a1)
 
 Add each as a one-time **Walk With Me Wednesdays** event. Start at **11:00 a.m. Eastern**, leave the end time blank, and enter **weather pending** in Notes.
 

@@ -11,10 +11,12 @@ Capture future work here.
 
 ## In progress
 
-- [ ] Approve and enter the four December 2026 Wednesday walks in the owner calendar. January 2027 schedule pending. See [[December 2026 Approval]].
+- [ ] January 2027 walk schedule pending from Julie.
 - [ ] Review placement for the portrait and earlier exercise photo.
 
 ## Done
+
+- [x] Enter and verify the four December 2026 Wednesday walks on the live owner calendar. See [[December 2026 Approval]].
 
 - [x] Add the approved Crown Farm, Knox and Avondale walking-page content and the three video placements to the site source. See [[December 2026 Approval]].
 

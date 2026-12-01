@@ -37,4 +37,4 @@ See [[Local Development]] and [[Deployment]].
 
 The November 29 live event-feed check returned zero December events and zero recurring events. See [[December 2026 Approval]] for the four proposed entries and exact notes. January 2027 is pending.
 
-The November 30 check again found zero December or recurring events. The live browser showed the owner sign-in prompt, so the four entries are still pending.
+On November 30, the duplicate check found zero December or recurring events. Added the four approved one-time walks through the owner calendar API and verified that each appears once on the public feed. All start at 11:00 a.m. Eastern with a blank end time and notes that read “weather pending.” December 23 has no walk.

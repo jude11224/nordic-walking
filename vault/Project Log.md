@@ -83,3 +83,8 @@ Prepared the vault and root agent instructions for main at the user’s request.
 ## 2026-11-30 — December walks published
 
 - Checked for duplicates and added four one-time walks on December 2, 9, 16, and 30. Verified each appears once in the public feed at 11:00 a.m., with a blank end time and notes that read “weather pending.” December 23 has no walk. January 2027 is pending.
+
+## 2026-12-22 — Event list date accessibility
+
+- Live homepage event cards omitted the occurrence date in the accessibility tree. Prepared a narrowly scoped fix to expose the full occurrence date in shared upcoming/month-list rendering; the existing date badge, layout, dates, and APIs are unchanged.
+- Verified the change locally against one-time and recurring event fixtures; no calendar data or production registration records were changed.

@@ -117,6 +117,7 @@
 
     var info = el('div', { class: 'cal-info' }, [
       el('h3', { text: e.title }),
+      el('time', { class: 'visually-hidden', datetime: occ.date, text: dt.toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' }) }),
       el('p', { class: 'cal-meta', text: meta.join(' · ') }),
       e.notes ? el('p', { class: 'cal-notes', text: e.notes }) : null,
     ]);
